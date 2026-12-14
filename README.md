@@ -1,6 +1,6 @@
 ### hi there, i'm jacob!
 
-i'm a systems engineer in the NYC area. i work on infrastructure and site reliability, and i'm into homelabbing, robotics, autonomous systems, archery, and hiking.
+i am a systems engineer / site reliability engineer / infrastructure engineer located in the NYC area. some of my interests include homelabbing, robotics/autonomous systems, archery, hiking, and spending time with my family.
 
 you can find my blog and the rest of my links at [jgerega.cc](https://jgerega.cc/).
 
